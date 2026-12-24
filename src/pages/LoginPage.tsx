@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import loginImage from '../assets/images/policypro_login_editorial_1798037811245.jpg';
 import { Eye, EyeOff, Info, Moon, Shield, Sun } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 import { useTheme } from '../context/ThemeContext';
@@ -183,7 +184,7 @@ export function LoginPage() {
         <div className="relative h-full w-full overflow-hidden bg-gradient-to-br from-[#EDE7FF] via-[#D8CCFF] to-[#5B21B6]">
           {!imgFailed && (
             <img
-              src="/src/assets/images/policypro_login_editorial_1798037811245.jpg"
+              src={loginImage}
               alt="Modern sunlit glass financial headquarters atrium with subtle violet architectural reflections"
               referrerPolicy="no-referrer"
               onError={() => setImgFailed(true)}
