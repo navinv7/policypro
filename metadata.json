@@ -1,0 +1,6 @@
+{
+  "name": "PolicyPro",
+  "description": "Insurance policy holder management system by Data Alcott Systems (WD-LIC-002 / DAS-LIC-002) for tracking holders, policies, premiums, renewals, claims, communications, and analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
